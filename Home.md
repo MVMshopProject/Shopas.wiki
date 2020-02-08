@@ -1,1 +1,1 @@
-Welcome to the Shopas wiki!
+Wiki skirta atlikti mūsų komandai paskirtą projektą.
